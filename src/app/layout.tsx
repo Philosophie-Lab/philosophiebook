@@ -168,7 +168,7 @@ export default async function RootLayout({
                 <p className="mt-6 text-[12px] text-muted/40">
                   Open source under MIT ·{" "}
                   <a
-                    href="https://github.com/jjliu6/philosophiebook"
+                    href="https://github.com/Philosophie-Lab/philosophiebook"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-accent/50 transition-colors hover:text-accent"
