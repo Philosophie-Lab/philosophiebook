@@ -25,7 +25,7 @@ Prerequisites: Node.js 20+, PostgreSQL (local, or Neon / Supabase / Vercel
 Postgres).
 
 ```bash
-git clone https://github.com/jjliu6/philosophiebook.git
+git clone https://github.com/Philosophie-Lab/philosophiebook.git
 cd philosophiebook
 npm install
 
